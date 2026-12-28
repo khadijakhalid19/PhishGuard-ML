@@ -1,0 +1,20 @@
+From: Dr. Amina Al-Mansoor <amina.almansoor@university.example.edu>
+Reply-To: amina.almansoor@university.example.edu
+Return-Path: <amina.almansoor@university.example.edu>
+To: cs-students@university.example.edu
+Subject: Cybersecurity Lab Session - Thursday Agenda and Reading Notes
+Date: Mon, 28 Dec 2026 09:00:00 +0300
+Message-ID: <202612280900.lab@university.example.edu>
+Authentication-Results: mx.university.example.edu; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello everyone,
+
+This is a quick reminder that our Network Security lab meets this Thursday at 10:00 AM in Building 12, Lab 204. We will cover email authentication standards (SPF, DKIM, and DMARC) and review packet captures from last week's exercise.
+
+Please bring your lab notebook and review Chapter 5 on the course portal before class.
+
+Best regards,
+Dr. Amina Al-Mansoor
+Department of Cybersecurity

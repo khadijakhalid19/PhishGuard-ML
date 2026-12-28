@@ -1,0 +1,59 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets, environment files & credentials
+.env
+.env.*
+.streamlit/secrets.toml
+secrets.toml
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local SQLite scan history & databases
+data/scan_history.db
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+
+# Private email dumps & user uploads (keep ONLY fictional demo samples)
+*.eml
+!data/samples/fictional_phishing_sample.eml
+!data/samples/fictional_legitimate_sample.eml
+*.msg
+*.mbox
+data/private/
+
+# Large datasets & archives (see README.md for download instructions)
+data/Phishing_Email.csv
+data/raw/
+*.parquet
+*.zip
+*.tar.gz
+*.7z
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Testing, linting & caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log

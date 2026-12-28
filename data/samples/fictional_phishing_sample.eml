@@ -1,0 +1,21 @@
+From: PayPal Security Center <alerts@paypal-verify-security.invalid>
+Reply-To: support-desk@mail-recovery-center.invalid
+Return-Path: <bounce@bulk-mailer-99.invalid>
+To: student.demo@university.example.edu
+Subject: URGENT: Your PayPal Account Has Been Suspended - Verify Within 24 Hours
+Date: Mon, 28 Dec 2026 10:15:00 +0300
+Message-ID: <998123.demo@bulk-mailer-99.invalid>
+Authentication-Results: mx.university.example.edu; spf=fail smtp.mailfrom=bulk-mailer-99.invalid; dkim=fail header.d=paypal-verify-security.invalid; dmarc=fail header.from=paypal-verify-security.invalid
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+We detected unauthorized access to your PayPal account. Your account will be permanently suspended within 24 hours unless you verify your identity immediately.
+
+Please visit the portal below to confirm your password, billing details, and enter the 6-digit OTP verification code:
+http://paypal.com.account-verify-portal.xyz/signin/confirm?session=892341234987234
+
+Failure to comply will result in account termination.
+
+PayPal Security Team
